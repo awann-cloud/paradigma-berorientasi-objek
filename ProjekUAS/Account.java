@@ -1,6 +1,4 @@
-package ProjekUAS;
-
-    public class Account {
+public class Account {
     protected String username;
     protected String password;
     private int coins;

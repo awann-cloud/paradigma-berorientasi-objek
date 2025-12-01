@@ -1,5 +1,3 @@
-package ProjekUAS;
-
 public abstract class Doll {
     private String namaBoneka;
     private String rarity;
