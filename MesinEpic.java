@@ -1,7 +1,7 @@
 package ProjekUAS;
 
-public class Mesin2 extends Mesin {
-    public Mesin2(String namaMesin, int hargaMain, double successRate) {
+public class MesinEpic extends Mesin {
+    public MesinEpic(String namaMesin, int hargaMain, double successRate) {
         super("Mesin Epic", 40, 0.4);
 
         addDoll(new CommonDoll("Shinobu Kocho (Hashira Serangga)", "Epic"));

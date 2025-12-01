@@ -1,7 +1,7 @@
 package ProjekUAS;
 
-public class Mesin1 extends Mesin {
-    public Mesin1(String namaMesin, int hargaMain, double successRate) {
+public class MesinCommon extends Mesin {
+    public MesinCommon(String namaMesin, int hargaMain, double successRate) {
         super("Mesin Common", 20, 0.8);
 
         addDoll(new CommonDoll("Sumi Nakahara", "Common"));
