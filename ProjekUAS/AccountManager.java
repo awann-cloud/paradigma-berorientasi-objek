@@ -1,4 +1,4 @@
-package ProjekUAS;
+
 
 import java.util.ArrayList;
 import java.util.List;
@@ -12,12 +12,6 @@ public class AccountManager implements AccountService {
 
     @Override
     public void register(String username, String password) {
-        for (Account acc : accounts) {
-            if (acc.getUsername().equals(username)) {
-                System.out.println("Username sudah digunakan!");
-                return;
-            }
-        }
 
         Account newAcc = new Account(username, password);
         accounts.add(newAcc);

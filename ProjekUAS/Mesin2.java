@@ -1,5 +1,3 @@
-package ProjekUAS;
-
 public class Mesin2 extends Mesin {
     public Mesin2(String namaMesin, int hargaMain, double successRate) {
         super("Mesin Epic", 40, 0.4);

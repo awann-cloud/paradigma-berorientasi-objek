@@ -1,5 +1,3 @@
-package ProjekUAS;
-
 public class Mesin1 extends Mesin {
     public Mesin1(String namaMesin, int hargaMain, double successRate) {
 
